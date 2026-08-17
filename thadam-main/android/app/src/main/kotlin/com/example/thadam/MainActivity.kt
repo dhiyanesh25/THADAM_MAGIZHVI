@@ -1,4 +1,4 @@
-package com.example.thadam
+package com.thadam.magizhvi
 
 import io.flutter.embedding.android.FlutterActivity
 
